@@ -88,6 +88,16 @@ export async function replaceAll(code, data) {
   await commitOps(ops);
 }
 
+/** 자동 업데이트(updates/ 폴더) 중 이 가족 공간에 이미 적용한 것 */
+export async function getApplied(code) {
+  const snap = await getDoc(metaRef(code, 'updates'));
+  return snap.exists() ? (snap.data().applied || {}) : {};
+}
+
+export function markApplied(code, id) {
+  return setDoc(metaRef(code, 'updates'), { applied: { [id]: new Date().toISOString() } }, { merge: true });
+}
+
 /** 업데이트 파일: 같은 id는 덮어쓰고 새 id는 추가 (나머지는 그대로) */
 export async function upsertMany(code, data) {
   const ops = [];

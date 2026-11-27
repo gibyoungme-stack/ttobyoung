@@ -134,7 +134,45 @@ function enter(code) {
   });
   const hash = location.hash.replace('#', '');
   show(VIEWS[hash] ? hash : 'calendar');
+  autoUpdate();
 }
+
+// ---------- 자동 업데이트 ----------
+// Claude가 저장소 updates/ 폴더에 올린 업데이트 파일을 앱을 열 때 자동으로 적용.
+// 적용한 id는 meta/updates에 기록해서 두 폰 어디서든 한 번만 들어감.
+// 경제(finance)는 공개 경로로 다루지 않으므로 자동 업데이트에서는 무시.
+let updating = false;
+let lastUpdateCheck = 0;
+async function autoUpdate() {
+  const code = state.code;
+  if (!code || updating || Date.now() - lastUpdateCheck < 60_000) return;
+  updating = true; lastUpdateCheck = Date.now();
+  try {
+    const res = await fetch(`updates/index.json?t=${Date.now()}`, { cache: 'no-store' });
+    if (!res.ok) return;
+    const ids = (await res.json()).updates || [];
+    if (!ids.length) return;
+    const applied = await db.getApplied(code);
+    const notes = [];
+    for (const id of ids) {
+      if (applied[id] || state.code !== code) continue;
+      const r = await fetch(`updates/${encodeURIComponent(id)}.json?t=${Date.now()}`, { cache: 'no-store' });
+      if (!r.ok) continue;
+      const data = await r.json();
+      if (data?.type !== 'ttobyoung-update') continue;
+      delete data.finance;
+      await db.upsertMany(code, data);
+      await db.markApplied(code, id);
+      notes.push(data.note || id);
+    }
+    if (notes.length) toast(`자동 반영 · ${notes.join(' · ')}`);
+  } catch (e) {
+    console.warn('자동 업데이트 확인 실패', e);
+  } finally {
+    updating = false;
+  }
+}
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') autoUpdate(); });
 
 function leave() {
   state.unsub?.(); state.unsub = null;
