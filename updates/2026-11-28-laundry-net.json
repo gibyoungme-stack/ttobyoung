@@ -1,0 +1,12 @@
+{
+  "type": "ttobyoung-update",
+  "note": "세탁망 구매 (뱀부베베)",
+  "gear": [
+    {
+      "id": "laundry-net",
+      "status": "구매 완료",
+      "pick": "뱀부베베 세탁망",
+      "note": "2026-11-28 링크맘 본점에서 구매"
+    }
+  ]
+}
