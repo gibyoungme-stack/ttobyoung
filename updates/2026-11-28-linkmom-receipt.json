@@ -1,0 +1,64 @@
+{
+  "type": "ttobyoung-update",
+  "note": "11/28 링크맘 구매 영수증 반영 (총 235,100원)",
+  "gear": [
+    {
+      "id": "bottle",
+      "status": "구매 완료",
+      "storePrice": 93700,
+      "pick": "더블하트 모유실감 3세대 PPSU 160ml 트윈 + 헤겐 PPSU 150ml 트윈 (총 4병)",
+      "storeNote": "2026-11-28 링크맘 용인본점 구매: 더블하트 모유실감3 헬로베이비 트윈 29,900 / 헤겐 150ml 트윈(꼭지 포함) 48,000 / 더블하트 3세대 젖꼭지 SS 15,800"
+    },
+    {
+      "id": "bath-thermo",
+      "status": "구매 완료",
+      "storePrice": 14900,
+      "storeNote": "2026-11-28 링크맘 용인본점 구매: 휴비딕 HBT-30 14,900"
+    },
+    {
+      "id": "bottle-soap",
+      "status": "구매 완료",
+      "storePrice": 13900,
+      "storeNote": "2026-11-28 링크맘 용인본점 구매: 레드루트 젖병세정제 무향 750ml 13,900"
+    },
+    {
+      "id": "pacifier",
+      "status": "구매 완료",
+      "storePrice": 11400,
+      "pick": "모윰 올실리콘 마카롱 쪽쪽이 1단계",
+      "storeNote": "2026-11-28 링크맘 용인본점 구매: 11,400"
+    },
+    {
+      "id": "cloth-diaper",
+      "status": "구매 완료",
+      "storePrice": 29500,
+      "pick": "밤부베베 시그니처 사각기저귀",
+      "storeNote": "2026-11-28 링크맘 용인본점 구매: 29,500 (처음 2~3번 빨고 사용)"
+    },
+    {
+      "id": "laundry-net",
+      "status": "구매 완료",
+      "storePrice": 29000,
+      "pick": "밤부베베 무형광 세탁망 원형 3종 + 이불세탁망",
+      "storeNote": "2026-11-28 링크맘 용인본점 구매: 원형 3종 16,500 / 이불세탁망 12,500"
+    },
+    {
+      "id": "gauze",
+      "status": "구매 완료",
+      "storePrice": 34000,
+      "pick": "밤부베베 시그니처 거즈손수건",
+      "storeNote": "2026-11-28 링크맘 용인본점 구매: 17,000 × 2개"
+    },
+    {
+      "id": "hooks",
+      "category": "생활",
+      "name": "고리세트",
+      "when": "출산 전",
+      "order": 20,
+      "status": "구매 완료",
+      "storePrice": 8700,
+      "pick": "마더케이 베이직 고리세트 30P",
+      "storeNote": "2026-11-28 링크맘 용인본점 구매: 8,700"
+    }
+  ]
+}
