@@ -1,0 +1,13 @@
+{
+  "type": "ttobyoung-update",
+  "note": "피지오겔 탑투토 워시 구매",
+  "gear": [
+    {
+      "id": "wash",
+      "status": "구매 완료",
+      "storePrice": 24000,
+      "pick": "피지오겔 DMT 베이비 탑투토 워시 300ml",
+      "storeNote": "2026-11-29 구매 24,000원"
+    }
+  ]
+}
