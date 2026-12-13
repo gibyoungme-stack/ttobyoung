@@ -1,0 +1,24 @@
+{
+  "type": "ttobyoung-update",
+  "note": "스토케 구매 (1월 배송)",
+  "gear": [
+    {
+      "id": "highchair",
+      "status": "구매 완료",
+      "storePrice": 635000,
+      "pick": "스토케",
+      "storeNote": "2026-12-13 구매 63.5만원, 2027년 1월 배송 예정"
+    }
+  ],
+  "events": [
+    {
+      "id": "e-stokke-delivery",
+      "title": "스토케 배송 예정",
+      "type": "shopping",
+      "start": "2027-01",
+      "end": null,
+      "place": "",
+      "note": "12/13 구매 63.5만원"
+    }
+  ]
+}
