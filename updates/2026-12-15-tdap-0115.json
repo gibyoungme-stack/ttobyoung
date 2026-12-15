@@ -1,0 +1,11 @@
+{
+  "type": "ttobyoung-update",
+  "note": "백일해 접종 1/15로 확정",
+  "events": [
+    {
+      "id": "e-tdap",
+      "start": "2027-01-15",
+      "end": null
+    }
+  ]
+}
